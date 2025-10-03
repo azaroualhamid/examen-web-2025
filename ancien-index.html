@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examen Web - Site Pédagogique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- Header / Menu -->
+    <header class="bg-blue-600 text-white p-4 sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold">Examen Web</h1>
+            <ul class="flex gap-4">
+                <li><a href="#timeline" class="hover:underline">Timeline</a></li>
+                <li><a href="#url" class="hover:underline">URL</a></li>
+                <li><a href="#domaines" class="hover:underline">Noms de domaine</a></li>
+                <li><a href="#standards" class="hover:underline">Standards</a></li>
+                <li><a href="#securite" class="hover:underline">Sécurité</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="text-center py-16 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+        <h2 class="text-4xl font-bold mb-4">Le Web expliqué simplement</h2>
+        <p class="text-lg">Un site pédagogique pour ton examen : timeline, URL, DNS, standards et sécurité.</p>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="container mx-auto py-16">
+        <h3 class="text-2xl font-bold mb-6">Timeline du Web</h3>
+        <ul class="space-y-4">
+            <li><strong>1969 :</strong> ARPANET — réseau expérimental qui pose les bases d'Internet.</li>
+            <li><strong>1989 :</strong> WWW (Tim Berners-Lee) — invention du Web, hypertextes & URL.</li>
+            <li><strong>1993 :</strong> Navigateurs Mosaic — démocratisation graphique.</li>
+            <li><strong>1995 :</strong> JavaScript — interactivité et applications web.</li>
+            <li><strong>1998 :</strong> W3C — standards du Web pour éviter le chaos.</li>
+            <li><strong>2004–2010 :</strong> Web 2.0 — réseaux sociaux, contenus utilisateurs.</li>
+            <li><strong>2014–2020 :</strong> Responsive & PWA — mobile first et hors-ligne.</li>
+            <li><strong>2020s :</strong> Jamstack & IA — génération statique et intégration IA.</li>
+        </ul>
+    </section>
+
+    <!-- URL -->
+    <section id="url" class="bg-gray-100 py-16">
+        <div class="container mx-auto">
+            <h3 class="text-2xl font-bold mb-6">URL : structure & codes HTTP</h3>
+            <p class="mb-4"><strong>Exemple :</strong> https://www.example.com:443/path/page.html?utm=1#section</p>
+            <ul class="list-disc pl-6 space-y-1">
+                <li><strong>scheme :</strong> https (protocole)</li>
+                <li><strong>host :</strong> nom de domaine</li>
+                <li><strong>port :</strong> optionnel (défaut 80/443)</li>
+                <li><strong>path :</strong> ressource</li>
+                <li><strong>query :</strong> paramètres clé=valeur</li>
+                <li><strong>fragment :</strong> ancre</li>
+            </ul>
+            <h4 class="text-xl mt-6 mb-2">Codes HTTP & redirections</h4>
+            <ul class="list-disc pl-6 space-y-1">
+                <li>200 OK — ressource retournée</li>
+                <li>301 Moved Permanently — redirection permanente (SEO)</li>
+                <li>302 Found — redirection temporaire</li>
+                <li>404 Not Found — ressource introuvable</li>
+                <li>500 Internal Server Error — erreur serveur</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Domaines -->
+    <section id="domaines" class="container mx-auto py-16">
+        <h3 class="text-2xl font-bold mb-6">Noms de domaine & DNS</h3>
+        <p class="mb-4">Un domaine est une adresse lisible (ex : monexemple.com) traduite en adresse IP par le DNS.</p>
+        <ul class="list-disc pl-6 space-y-1">
+            <li><strong>ICANN :</strong> coordination mondiale.</li>
+            <li><strong>Registry :</strong> gère un TLD (.com, .fr).</li>
+            <li><strong>Registrar :</strong> sociétés (OVH, Gandi, GoDaddy).</li>
+            <li><strong>DNS :</strong> enregistrements A, AAAA, CNAME, MX, TXT…</li>
+        </ul>
+        <p class="mt-4"><strong>Cycle :</strong> disponible → enregistrement → renouvellement → expiration →
+            suppression.</p>
+    </section>
+
+    <!-- Standards -->
+    <section id="standards" class="bg-gray-100 py-16">
+        <div class="container mx-auto">
+            <h3 class="text-2xl font-bold mb-6">Standards du Web</h3>
+            <p>Les standards (W3C, WHATWG, ECMA) définissent HTML, CSS, JS, HTTP… Ils garantissent compatibilité et
+                accessibilité.</p>
+            <ul class="list-disc pl-6 space-y-1 mt-4">
+                <li><strong>W3C :</strong> HTML, CSS, ARIA.</li>
+                <li><strong>WHATWG :</strong> HTML Living Standard.</li>
+                <li><strong>ECMA :</strong> JavaScript (ECMAScript).</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sécurité -->
+    <section id="securite" class="container mx-auto py-16">
+        <h3 class="text-2xl font-bold mb-6">Sécurité</h3>
+        <h4 class="font-semibold mb-2">Attaques courantes</h4>
+        <ul class="list-disc pl-6 space-y-1">
+            <li>Phishing : faux sites pour voler identifiants.</li>
+            <li>Malware : logiciels malveillants.</li>
+            <li>Brute force : essais massifs de mots de passe.</li>
+            <li>Scraping abusif : surcharge, violation des ToS.</li>
+            <li>Injection (XSS/SQL) : code malveillant dans les entrées.</li>
+        </ul>
+        <h4 class="font-semibold mt-6 mb-2">Bonnes pratiques</h4>
+        <ul class="list-disc pl-6 space-y-1">
+            <li>HTTPS partout (Let’s Encrypt).</li>
+            <li>Valider/échapper les entrées utilisateur.</li>
+            <li>Limiter les tentatives (rate limiting).</li>
+            <li>2FA et mots de passe forts.</li>
+            <li>Headers de sécurité (CSP, HSTS…).</li>
+            <li>Mises à jour et sauvegardes régulières.</li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white text-center p-4">
+        <p>© 2025 — Préparé pour examen. Sources : MDN, W3C, ICANN.</p>
+    </footer>
+
+</body>
+
+</html>
